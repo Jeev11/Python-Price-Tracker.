@@ -59,7 +59,8 @@ Run the script on VSCode:
    1. Open the code in VSCode.
    2. Open new Terminal
    3. Run this command
-        python tracker.py
+      
+      python tracker.py
 
 The script will:
 
@@ -73,7 +74,3 @@ The script will:
 
 * **Amazon Blocking:** Amazon aggressively blocks bots. If you see a `503` error or "Title not found," try waiting a few hours or updating the `User-Agent` string in the `HEADERS` dictionary.
 * **Currency Support:** This script is optimized for Amazon India (`amazon.in`) and the Rupee (`₹`) symbol.
-
-## 📄 License
-
-This project is open-source and available under the MIT License.
