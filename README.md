@@ -39,6 +39,7 @@ Before running the script, you need:
 1. **Clone the Repository**
 
 2. **Install Dependencies**
+
    Run this command in the cmd.
    
    pip install requests beautifulsoup4
